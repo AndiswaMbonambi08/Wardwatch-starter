@@ -1,8 +1,6 @@
 # WardWatch
 
-The starter for the Week 8 revision challenge. Residents report faults in their ward (potholes, streetlights, burst pipes), and the ward officer works through them. This app shows the public list of fault types, lets people sign in, lists the faults they may see, and follows each one until it's fixed.
-
-The brief (the rounds, the rules and the timings) is the PDF your instructor hands out. This file covers how to run the project and the API you'll be calling.
+Residents report faults in their ward (potholes, streetlights, burst pipes), and the ward officer works through them. This app shows the public list of fault types, lets people sign in, lists the faults they may see, and follows each one until it's fixed.
 
 ## Run it
 
@@ -43,8 +41,6 @@ Every account's password is `WardWatch-2026!`.
 ## The API
 
 A real HTTP server on port 4100, called by **your Next.js server**, never by the browser. It has no CORS headers, so a browser can't call it anyway. The contract is `openapi.json`, and `src/api/schema.d.ts` was generated from it with `npm run generate:api`.
-
-**Read the contract before you code: it is not the same as Matric Compass.**
 
 | Endpoint | Notes |
 |---|---|
